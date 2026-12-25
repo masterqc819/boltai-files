@@ -1,29 +1,27 @@
 {
-  "app": "Bolt AI",
-  "version": "1.17",
-  "versionName": "1.17",
-  "versionCode": 30,
-  "code": 30,
-  "generation": "gen1",
-  "releaseTag": "boltai-v1.17.0",
-  "releaseUrl": "https://github.com/masterqc819/boltai-files/releases/tag/boltai-v1.17.0",
-  "apk_url": "https://github.com/masterqc819/boltai-files/releases/download/boltai-v1.17.0/boltai-v1.17.0.apk",
-  "sha256Prefix": "1e8888",
-  "android": {
-    "version": "1.17",
-    "versionCode": 30,
-    "apk_url": "https://github.com/masterqc819/boltai-files/releases/download/boltai-v1.17.0/boltai-v1.17.0.apk",
-    "sha256Prefix": "1e8888"
+  "version": "1.3.0",
+  "model_file": "BoltAi-Gen1-v1.3-Q4_0.gguf",
+  "model_bytes": 3349529408,
+  "model_sha256": "04e195a895219276b37620e28ea3631d3b7b6aa265c50a7e561a7160f154df4b",
+  "parts": [
+    {
+      "name": "BoltAi-Gen1-v1.3-Q4_0.gguf.part00",
+      "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.gguf.part00",
+      "bytes": 1677721600,
+      "sha256": "88c9dd59b1b16d003577107989920f90af120c1d77bea94d820cdcfa8cda38bf"
+    },
+    {
+      "name": "BoltAi-Gen1-v1.3-Q4_0.gguf.part01",
+      "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.gguf.part01",
+      "bytes": 1671807808,
+      "sha256": "0ae6fdf447ae7f2cb87f3585104c1cb198e66f8409c15864b6a96007a625b2df"
+    }
+  ],
+  "mmproj": {
+    "name": "BoltAi-Gen1-mmproj.gguf",
+    "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.gguf",
+    "bytes": 986833664,
+    "sha256": "021059cce659fe7f9170d5599761d7bbaf644b798dab9503aca30dc43e6beb14"
   },
-  "windows": {
-    "generation": "gen1",
-    "releaseTag": "boltai-v1.17.0",
-    "releaseUrl": "https://github.com/masterqc819/boltai-files/releases/tag/boltai-v1.17.0",
-    "parts": []
-  },
-  "manifest": {
-    "generation": "gen1",
-    "index": "docs/latest.json",
-    "gen1Index": "docs/gen1/latest.json"
-  }
+  "join": "Download part00+part01 in order, concatenate, verify model_sha256. Bolt AI app parts-download support is the next app update; until then use scripts/join-gen1.*"
 }
