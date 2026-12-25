@@ -1,0 +1,29 @@
+{
+  "app": "Bolt AI",
+  "version": "1.17",
+  "versionName": "1.17",
+  "versionCode": 30,
+  "code": 30,
+  "generation": "gen1",
+  "releaseTag": "boltai-v1.17.0",
+  "releaseUrl": "https://github.com/masterqc819/boltai-files/releases/tag/boltai-v1.17.0",
+  "apk_url": "https://github.com/masterqc819/boltai-files/releases/download/boltai-v1.17.0/boltai-v1.17.0.apk",
+  "sha256Prefix": "1e8888",
+  "android": {
+    "version": "1.17",
+    "versionCode": 30,
+    "apk_url": "https://github.com/masterqc819/boltai-files/releases/download/boltai-v1.17.0/boltai-v1.17.0.apk",
+    "sha256Prefix": "1e8888"
+  },
+  "windows": {
+    "generation": "gen1",
+    "releaseTag": "boltai-v1.17.0",
+    "releaseUrl": "https://github.com/masterqc819/boltai-files/releases/tag/boltai-v1.17.0",
+    "parts": []
+  },
+  "manifest": {
+    "generation": "gen1",
+    "index": "docs/latest.json",
+    "gen1Index": "docs/gen1/latest.json"
+  }
+}
