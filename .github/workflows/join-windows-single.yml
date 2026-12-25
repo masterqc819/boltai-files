@@ -1,4 +1,4 @@
-name: Join Windows v1.7.0 into single file
+name: Cleanup Windows v1.7.0 split parts
 on:
   push:
     paths: ['.github/workflows/join-windows-single.yml']
@@ -6,20 +6,15 @@ on:
 permissions:
   contents: write
 jobs:
-  join:
+  cleanup:
     runs-on: ubuntu-latest
     steps:
-      - name: Download parts, join, verify, upload single zip
+      - name: Delete split parts and checksums from release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          mkdir -p /tmp/w && cd /tmp/w
-          for i in 00 01 02 03 04 05; do
-            curl -fL --retry 3 -o "part$i" "https://github.com/masterqc819/boltai-files/releases/download/boltai-windows-v1.7.0/BoltAI-Windows-v1.7.0.zip.part$i"
+          for name in BoltAI-Windows-v1.7.0.zip.part00 BoltAI-Windows-v1.7.0.zip.part01 BoltAI-Windows-v1.7.0.zip.part02 BoltAI-Windows-v1.7.0.zip.part03 BoltAI-Windows-v1.7.0.zip.part04 BoltAI-Windows-v1.7.0.zip.part05 SHA256SUMS; do
+            gh release delete-asset boltai-windows-v1.7.0 "$name" --repo masterqc819/boltai-files --yes
           done
-          cat part00 part01 part02 part03 part04 part05 > BoltAI-Windows-v1.7.0.zip
-          test "$(stat -c%s BoltAI-Windows-v1.7.0.zip)" = "123048519"
-          echo "5d533e201208fd3eaa8f4834a9ab41c88a212d52141d70e51d690a83f17bba41  BoltAI-Windows-v1.7.0.zip" | sha256sum -c -
-          gh release upload boltai-windows-v1.7.0 BoltAI-Windows-v1.7.0.zip --repo masterqc819/boltai-files --clobber
-          gh release view boltai-windows-v1.7.0 --repo masterqc819/boltai-files --json assets --jq '.assets[] | "\(.name) \(.size)"'
+          gh release view boltai-windows-v1.7.0 --repo masterqc819/boltai-files --json assets --jq '.assets[] | "\(.name) \(.size) \(.digest)"'
