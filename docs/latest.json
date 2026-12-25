@@ -1,11 +1,11 @@
 {
   "app": {
     "name": "Bolt AI",
-    "version": "1.19.0",
-    "versionCode": 32,
-    "apk_url": "https://github.com/masterqc819/boltai-files/releases/download/boltai-v1.19.0/BoltAI-v1.19.0.apk",
-    "sha256": "7af8104fe034f31b0b9612f30af30d628e1db3547b580c3b159f0ea4507d043a",
-    "bytes": 32361879
+    "version": "1.20.0",
+    "versionCode": 33,
+    "apk_url": "https://github.com/masterqc819/boltai-files/releases/download/boltai-v1.20.0/BoltAI-v1.20.0.apk",
+    "sha256": "f82246957a4e4471ed0219ca889098cc9cd722ea15019d1bff313ea9be42eda9",
+    "bytes": 32374167
   },
   "gen1": {
     "version": "1.3.0",
