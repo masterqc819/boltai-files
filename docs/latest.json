@@ -1,11 +1,11 @@
 {
   "app": {
     "name": "Bolt AI",
-    "version": "1.24.0",
-    "versionCode": 37,
-    "apk_url": "https://github.com/masterqc819/boltai-files/releases/download/boltai-v1.24.0/BoltAI-v1.24.0.apk",
-    "sha256": "7b161d5007488417eab76085f8981f7643de1b0377e3327ee96248fcfd2e031d",
-    "bytes": 33864098
+    "version": "1.25.0",
+    "versionCode": 38,
+    "apk_url": "https://github.com/masterqc819/boltai-files/releases/download/boltai-v1.25.0/BoltAI-v1.25.0.apk",
+    "sha256": "853194b680624ef873c3d1f338977a662674a921e75e742cbe3f8b4c3c5e58da",
+    "bytes": 33896866
   },
   "windows": {     "version": "1.6.2",     "parts_base": "https://github.com/masterqc819/boltai-files/releases/download/boltai-windows-v1.6.2/",     "parts": ["BoltAI-Windows-v1.6.2.zip.part00", "BoltAI-Windows-v1.6.2.zip.part01", "BoltAI-Windows-v1.6.2.zip.part02", "BoltAI-Windows-v1.6.2.zip.part03", "BoltAI-Windows-v1.6.2.zip.part04", "BoltAI-Windows-v1.6.2.zip.part05"],     "sha256": "f12777714a3da438d72f677812c1efc33e5d1b5c8a03f0bc55a65552902ab0eb",     "bytes": 125741413   },   "gen1": {
     "version": "1.3.0",
