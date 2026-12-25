@@ -9,30 +9,1269 @@
   },
   "gen1": {
     "version": "1.3.0",
+    "format": "split-zip-20mb",
     "model_file": "BoltAi-Gen1-v1.3-Q4_0.gguf",
     "model_bytes": 3349529408,
     "model_sha256": "04e195a895219276b37620e28ea3631d3b7b6aa265c50a7e561a7160f154df4b",
-    "parts": [
+    "model_zip_parts": [
       {
-        "name": "BoltAi-Gen1-v1.3-Q4_0.gguf.part00",
-        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.gguf.part00",
-        "bytes": 1677721600,
-        "sha256": "88c9dd59b1b16d003577107989920f90af120c1d77bea94d820cdcfa8cda38bf"
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.000",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.000",
+        "bytes": 20971520,
+        "sha256": "82a9e7022d9702a3a6e07bae2c69551187069f22d80d6abe3a3216d25884237e"
       },
       {
-        "name": "BoltAi-Gen1-v1.3-Q4_0.gguf.part01",
-        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.gguf.part01",
-        "bytes": 1671807808,
-        "sha256": "0ae6fdf447ae7f2cb87f3585104c1cb198e66f8409c15864b6a96007a625b2df"
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.001",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.001",
+        "bytes": 20971520,
+        "sha256": "d7de9e46e24114833ce3ffc151ca16ff5408101e9352f4a4f942672038e99052"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.002",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.002",
+        "bytes": 20971520,
+        "sha256": "7252c5ac496249188a8550509fb5595f22a68eca5424df5512665b2922fa94ae"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.003",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.003",
+        "bytes": 20971520,
+        "sha256": "060b2af045f3f2fd68518ab259d03a27abec0f780a97f916774cdc3c60997daf"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.004",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.004",
+        "bytes": 20971520,
+        "sha256": "54af5e278c6bf7079480feef5ffc8f3a64adf46245b094dd539df4b4f4369485"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.005",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.005",
+        "bytes": 20971520,
+        "sha256": "1b31c40380ea80a976f9721fc2def215b9a332ed4a589d746bb937f2438250ce"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.006",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.006",
+        "bytes": 20971520,
+        "sha256": "6a23e529067df6498c0c096dec863050cc8e435080eeea0f5fc336a2862fbc7f"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.007",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.007",
+        "bytes": 20971520,
+        "sha256": "17acdf04ded6d244649bb54c341881cadc5c313c12dbf1f48cf633400ee4f8f1"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.008",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.008",
+        "bytes": 20971520,
+        "sha256": "236433fcf477cb66da05c49046aa298e41cd277aa426084ad29debe5fe6fd88c"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.009",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.009",
+        "bytes": 20971520,
+        "sha256": "654b2586179e0167d4e3c97701814243a7b137ba40415f50922baf6585e0e1bd"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.010",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.010",
+        "bytes": 20971520,
+        "sha256": "e95f9333116859f80e487de9f4d6c3fa7a6f24d0019edeca31e72c703c0062ab"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.011",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.011",
+        "bytes": 20971520,
+        "sha256": "b8a1eeb1e86cd1474119d55afbe95713aa4b749cfada3b976a0393245a17b3a3"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.012",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.012",
+        "bytes": 20971520,
+        "sha256": "7139346ed36fd996c1f11fb1e1af015230dbeee665f0457d81ee64ef42fc8373"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.013",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.013",
+        "bytes": 20971520,
+        "sha256": "8a4c23212522e39c1346cf4ecdba554630a3dcf4365320746364b415b57a16cc"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.014",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.014",
+        "bytes": 20971520,
+        "sha256": "1bfa42207b8e567f53fcc34f0401619c4edc6d4f59e7bb1ab5cc5d0f2ce30e10"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.015",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.015",
+        "bytes": 20971520,
+        "sha256": "6a1a0a6b9d7e06280ebe888be19b0d86391d953360c996f013461acbbcea735e"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.016",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.016",
+        "bytes": 20971520,
+        "sha256": "0df4172a929e78927b6e8b78924edc52a8461d7b4f49ae979be225f653f93f9b"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.017",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.017",
+        "bytes": 20971520,
+        "sha256": "495cbea49e0cef992a89609065666d82c6f3efbf3554db479213bdc2e578b505"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.018",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.018",
+        "bytes": 20971520,
+        "sha256": "ff0f59290fc81971ae9609ed680dbd5316da2fb140c1a3a50e394531b0313a5b"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.019",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.019",
+        "bytes": 20971520,
+        "sha256": "8416bb982f6bd7628ed46413978729fe8f6cee5d7027255b8096df46eec19947"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.020",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.020",
+        "bytes": 20971520,
+        "sha256": "bf6baed17ecdae0536b007521115eb45667c16a162525520fbd1926a34765edf"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.021",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.021",
+        "bytes": 20971520,
+        "sha256": "00b584eb2b9cdfe2cdfc0914ffb29d084d02d513b5ea7911cc2affbb0e10cc5c"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.022",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.022",
+        "bytes": 20971520,
+        "sha256": "8551713ce2f8a55779ff41290adba86e628af04a5b8197d388ffdc6d3713d2a1"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.023",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.023",
+        "bytes": 20971520,
+        "sha256": "7cbe550ef965604bd1af3b1bb94cfada5b5a2670aac0ab1d9feab5f21331b8c2"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.024",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.024",
+        "bytes": 20971520,
+        "sha256": "11ed006f92d35ae1149d0eb159306a2f071132a713550e3265dbefcad11e64bf"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.025",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.025",
+        "bytes": 20971520,
+        "sha256": "7610021230921eff91f21eac28cf6a491f768c4082ba131eae7abea7485b4058"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.026",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.026",
+        "bytes": 20971520,
+        "sha256": "3e66c232417582fd5a9befcac6400df2dea3a5bbcc184233290c3cd78b64f14c"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.027",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.027",
+        "bytes": 20971520,
+        "sha256": "d57adc4954e166847df7566a238be393dafc37c192ef0530d6f1edbc55c520b2"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.028",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.028",
+        "bytes": 20971520,
+        "sha256": "5a266960e90babb9dea6f7f0ada8a48dfd4d916fece269103e57a1b0c8270628"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.029",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.029",
+        "bytes": 20971520,
+        "sha256": "ba3ce0a1e7715d4707d875f49089cda7eec614b07e906b8140d1b5ad85d6f5d4"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.030",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.030",
+        "bytes": 20971520,
+        "sha256": "ee7c2497756c8baaf4925f2a2c8ce23e38732cebf8c5d46509da78890e9294ac"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.031",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.031",
+        "bytes": 20971520,
+        "sha256": "c04a460ab17f3ec43dd252e53b9738ff7fe92f512973ae3a90e27630c7f5a09e"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.032",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.032",
+        "bytes": 20971520,
+        "sha256": "f83e7a2cc1b586deffb8ff447273a5eaffa46c13162b9c80bb077ecac5028f9a"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.033",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.033",
+        "bytes": 20971520,
+        "sha256": "b42e5b67f01e1ba3c5325e45ecd8cd8c0ec2763463d4fe242099f7cc2b2a1fd7"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.034",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.034",
+        "bytes": 20971520,
+        "sha256": "88be48b9dd5a7efef26f2927c3ff73fe8e6643757d8eba0e67a2e6b7245e56f4"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.035",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.035",
+        "bytes": 20971520,
+        "sha256": "c10c6c196a7f17a4a581cedd935ef21b8690f0670f987f812ee65def1bd945d4"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.036",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.036",
+        "bytes": 20971520,
+        "sha256": "ba0d796fa80edd8aef4bcf928c5a81f61e0dd31e53f7820bd065e915a55f1783"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.037",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.037",
+        "bytes": 20971520,
+        "sha256": "cdf06f930bcdf6a27f8c5924b031dc2f4c304babe9efe80ae09872d8cac4ee6d"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.038",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.038",
+        "bytes": 20971520,
+        "sha256": "37c3ca2e12d133c4ee0f6e9ce898be37ad9c45162403ab56e2021966e9c1ca5f"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.039",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.039",
+        "bytes": 20971520,
+        "sha256": "d894092f49731509ee1a21ab223ad7fd85be8b828b5e0fc99a3c85c83c3415bf"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.040",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.040",
+        "bytes": 20971520,
+        "sha256": "4ea775315f51211ce5dd3828a1c55007b82b258fac6a1e2de88d6922f0b86784"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.041",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.041",
+        "bytes": 20971520,
+        "sha256": "c6ced997ebb0dff9879233050614de28587a63ccc223407d793dda17c60e41d1"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.042",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.042",
+        "bytes": 20971520,
+        "sha256": "1271b80e8e594dae1fa012a0ec01936dca3dec38c830ff9a9b70d7aa40fd5277"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.043",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.043",
+        "bytes": 20971520,
+        "sha256": "59a4fa313a44280b84fce1f073e850b9873aae8d06b1e52c0f2ecedb47224ac3"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.044",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.044",
+        "bytes": 20971520,
+        "sha256": "7ff2985bf58343cbef987989a6c05960379bb2505c187922480f4eb5ce126f3c"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.045",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.045",
+        "bytes": 20971520,
+        "sha256": "b1c3fb5bf0659bca76026b6ddc1759dc5a0eae2dc81228e6e84596e2fa80033e"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.046",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.046",
+        "bytes": 20971520,
+        "sha256": "181c31d6dec1ff151c69386de32d145eaedc201134691eacc400c2a8ce4dfcb8"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.047",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.047",
+        "bytes": 20971520,
+        "sha256": "9e99cfda266cee5072ca10e59c4b2c0af9671f0db0de0b90e40ede3d6d589c32"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.048",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.048",
+        "bytes": 20971520,
+        "sha256": "a7db937ff921aaef9a4b19af182e96025b92daa752ae0726375ea81ebfc34fd3"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.049",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.049",
+        "bytes": 20971520,
+        "sha256": "a688bec71b73e866f7119e976d0e5e89cc683151a8d8d5b3a7a88e9a22ac97ae"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.050",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.050",
+        "bytes": 20971520,
+        "sha256": "1da4b30a1a9d02d52817d18da7f1f1f3800c5f20f25d4292b9f1250b4f428631"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.051",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.051",
+        "bytes": 20971520,
+        "sha256": "4e37a96fb34fc4c0df258b80bac510ff8cb3d0dd9d3b77455da2ef3d8c86d817"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.052",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.052",
+        "bytes": 20971520,
+        "sha256": "036b7e620e2d3e9a4b1c76afdc9eaee7a8b9037a82afbae319fcf6eff2de924f"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.053",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.053",
+        "bytes": 20971520,
+        "sha256": "b55843f05fea53985300f4bb8b640c40064e9e9175725f05c522d5dcacd8736f"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.054",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.054",
+        "bytes": 20971520,
+        "sha256": "df230a7a70bdb7af37549a5dc52717959cc36b6e5cb7a15f2b8aa368623a8ab9"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.055",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.055",
+        "bytes": 20971520,
+        "sha256": "6ad54d35272d06e0e8cee4c1afb15c23fd230e683f7c479539646d5668b7f7c4"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.056",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.056",
+        "bytes": 20971520,
+        "sha256": "2558ff69055f81100b39652c09b383592016b3338276d854e863aa59ecd70d85"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.057",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.057",
+        "bytes": 20971520,
+        "sha256": "81d45a8e522ca9b89d07926c61da0cbdd7e6797e39c54dc8e602c5cab1cd161c"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.058",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.058",
+        "bytes": 20971520,
+        "sha256": "26e7b44cee1b52fc403ab9c72c5e22d5c466ea924f59727e6f351c679d03a5d4"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.059",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.059",
+        "bytes": 20971520,
+        "sha256": "002885d0b44943405f74c00576bbf54dff4c5c67e8f1c2f0bfb403ce556093e1"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.060",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.060",
+        "bytes": 20971520,
+        "sha256": "0cc302a9be4d179758161aea62b8be150683928b2f9b8f4614e4f15c9c73540d"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.061",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.061",
+        "bytes": 20971520,
+        "sha256": "392f8f11cd36093dd4c0059d4377ff5351d55cfdc498cf59ce6831e4b6db690d"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.062",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.062",
+        "bytes": 20971520,
+        "sha256": "851f0f82fe5d7367cba24beb8d95e5c26931b014c232c807e5ca528b4938d3a4"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.063",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.063",
+        "bytes": 20971520,
+        "sha256": "bda20bc7c013dc40ec11a4a99e909e1fbe1a69ecf79d04581c1141f5e1df2b9a"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.064",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.064",
+        "bytes": 20971520,
+        "sha256": "0d0d1bd4954bc0f72b08fff55c01c19d65704f9b0d0acf2824c79671a31f046d"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.065",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.065",
+        "bytes": 20971520,
+        "sha256": "4caad8fc83b6e93bd316a4d16dc263e3cd7ec091ae663b70e2a4f46e29795f30"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.066",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.066",
+        "bytes": 20971520,
+        "sha256": "25ceaf79058ddec33173821760583fdf47c9bb51553374d8aa0b1e79797fbb52"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.067",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.067",
+        "bytes": 20971520,
+        "sha256": "613785c13a5df3e01d3c19056aea8a4020ee5cc8626aaa047726b1af5c69daf6"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.068",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.068",
+        "bytes": 20971520,
+        "sha256": "01896241d42bfa86c2c69dace2fa60ae5389e15a2689707481041eb3d50e2263"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.069",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.069",
+        "bytes": 20971520,
+        "sha256": "95c15d0d7085e5f0194fa5bd0f1260ce19e235802ab753a9cd249548bfffc37b"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.070",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.070",
+        "bytes": 20971520,
+        "sha256": "c8a1032ba8edce7b1103a45a59e11b732ecd07c2d85a0e65a2111560e570ddcd"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.071",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.071",
+        "bytes": 20971520,
+        "sha256": "38f4b13537eb69c22b5f3d9c4b2015ae52c129bc8a25a3328f8a62318990fc52"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.072",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.072",
+        "bytes": 20971520,
+        "sha256": "f8b19811184f27585d9efeb11a3ac4d52046697d2be7facb422487fb9c20e2c1"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.073",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.073",
+        "bytes": 20971520,
+        "sha256": "67d74f25ad5b5f586aa93aa2f45e47c9c48e125c564b0dfd8e0b6fa01dea5f8e"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.074",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.074",
+        "bytes": 20971520,
+        "sha256": "a667a8497cd3d25f5dfacbacaefdb8cb7cccabfae25070291c9201a5f1b67c44"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.075",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.075",
+        "bytes": 20971520,
+        "sha256": "33b819eef3cb0dd777fba135f47f5d0abc47acad4c6c34f0ae15c79bc249a26b"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.076",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.076",
+        "bytes": 20971520,
+        "sha256": "4e4db8d003d45f9f8dba9d035bde8b7f7edb9c0f452e06cefd4a5c1b1835bb92"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.077",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.077",
+        "bytes": 20971520,
+        "sha256": "96aa1dae9febc20b446307fb2825b8dcbb1ba198def4e574ff788d8571c622ca"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.078",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.078",
+        "bytes": 20971520,
+        "sha256": "94ee9aa10da8bfdd982c197b9be2b1d1695b1354e24913e17899dfb5d847f842"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.079",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.079",
+        "bytes": 20971520,
+        "sha256": "1f184701a3affea8750045bab141f8e3579c9fe110aa2ad996da309b585dd81f"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.080",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.080",
+        "bytes": 20971520,
+        "sha256": "e050a85e83c1508feb41290c12b344585073156159abee88e881de4d27d1eabc"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.081",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.081",
+        "bytes": 20971520,
+        "sha256": "7710d83576a2d021ec433ddeb95b2ce6e6ba21861f5c86dc2abfd79cf7fd28a3"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.082",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.082",
+        "bytes": 20971520,
+        "sha256": "99e894d71f765244bdb62562924bea4159e8db4a0cc8e5f7286247e5d5d10045"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.083",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.083",
+        "bytes": 20971520,
+        "sha256": "17e475dc86d9a4df067c41a8d6620ba3aaa2eaa5bf7c82c7b87180fcdab80d2d"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.084",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.084",
+        "bytes": 20971520,
+        "sha256": "73df3a2bcce21fb00b7d6615d145741e40a10793d27d8851ced9691c589a5ac8"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.085",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.085",
+        "bytes": 20971520,
+        "sha256": "7bffbee2238aa1c7f89932f79cd7f1255a93e6168a0338d8695959b9e2627a8b"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.086",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.086",
+        "bytes": 20971520,
+        "sha256": "62a053d20d554a18e98858be2428cbb41d8af20881952e25b3a4c31964ab1e18"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.087",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.087",
+        "bytes": 20971520,
+        "sha256": "f17db96800d5a3447d45a616c9a81f02a8844e07c50fa421e4a3edc9e9b899ee"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.088",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.088",
+        "bytes": 20971520,
+        "sha256": "32038f13e78c626fced0c0d96ffeece59a76acf472eca91863fc6426da4139f6"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.089",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.089",
+        "bytes": 20971520,
+        "sha256": "1951438fc29e555df26c40483b2ae34a0cfffe6fb194d9b6d7f1546473bbc599"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.090",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.090",
+        "bytes": 20971520,
+        "sha256": "8cfa9dc113f316eb9d5f900dfe909d64e3ccef34a3170d74769d7d4fda4be2c2"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.091",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.091",
+        "bytes": 20971520,
+        "sha256": "88701436be5e64a0c7ce80cf2ef388487e5d4c09e2ecf7801643ee4880f6e54e"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.092",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.092",
+        "bytes": 20971520,
+        "sha256": "19c748fd51702a3ca7a4292c9e38656f25af4d90e8e0a2d17ac2ab1d227061aa"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.093",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.093",
+        "bytes": 20971520,
+        "sha256": "f62f3c2d6977020c4889746fa6894e16031d78ec3da54041285dcdab31c208d3"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.094",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.094",
+        "bytes": 20971520,
+        "sha256": "583ec53c684dfcf45bf24857af9c83bc87f77ccc10dbd9a2dfb4281e0872878c"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.095",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.095",
+        "bytes": 20971520,
+        "sha256": "6fd01cee59e0bd7609b552f95cf5b0a3acac88bc906943ed9090c21122dc2344"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.096",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.096",
+        "bytes": 20971520,
+        "sha256": "bcfbbc3faca58c95ec70d7a9164b746adb7ba3180d341fdb08aa993685794ac5"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.097",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.097",
+        "bytes": 20971520,
+        "sha256": "0f45b5b589cc042bc0dce628b51e626fc8ea23dc01e88e0950043a4b9fd260b0"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.098",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.098",
+        "bytes": 20971520,
+        "sha256": "5b7d89844b04430b4628cd055d45b8229ba33c12555044d86b979ea425d45861"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.099",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.099",
+        "bytes": 20971520,
+        "sha256": "6a5ede3bff396381d655be49e9be4e9044130894405b72bb6164cfaef44f2a22"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.100",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.100",
+        "bytes": 20971520,
+        "sha256": "c429878d745d4e2c253e603e80e26bf1145efd4783f4b77531125b368f3167ff"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.101",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.101",
+        "bytes": 20971520,
+        "sha256": "c0f2800c92721425cb2e931021b2acd21b506681bf370fbe31b66f2b3ca695d8"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.102",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.102",
+        "bytes": 20971520,
+        "sha256": "5fe2f0324e8b479acd0ebb503e60d1c3192c4090bd12fa1e1151fe7724e545bb"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.103",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.103",
+        "bytes": 20971520,
+        "sha256": "2769fbdcf68bb2f74315ea542596de0bc0f8dc41978ee12aec667f2d1c67abe7"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.104",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.104",
+        "bytes": 20971520,
+        "sha256": "c6934ccdbe0599205636e67cb3568ab1bd5086cb1fcb05e733023fa1fbfafa0c"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.105",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.105",
+        "bytes": 20971520,
+        "sha256": "3e69c3550447c2d46c7d6fb4cdd31e19d3a2bfcb672fbf7b074cc3d9f031f11a"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.106",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.106",
+        "bytes": 20971520,
+        "sha256": "844cf9be15352502387d6e4f1b69e9b88869fee18013a1a2ab9f18e2ceffab85"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.107",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.107",
+        "bytes": 20971520,
+        "sha256": "acd32aa98dab95c3215374da344ab2aa43305eaf3397450e3922d55f6bcdf080"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.108",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.108",
+        "bytes": 20971520,
+        "sha256": "99011a40dc0c7a81ca2881f7028b1328f3ff0e25b1301a8f72492fa1a6577a3f"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.109",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.109",
+        "bytes": 20971520,
+        "sha256": "b817bd239829f0085e2cda31cbea4ab642f8373bf1d3d41861c6141a948745c4"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.110",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.110",
+        "bytes": 20971520,
+        "sha256": "bcfd86ec30e989adb20899dd3feab8ca8efe0c37e1ecba8b4f97c1c17f43fb7c"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.111",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.111",
+        "bytes": 20971520,
+        "sha256": "22d4fc550ce044d96b61456d9fead29583b3d529cef6ad7c183ae77969f89af9"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.112",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.112",
+        "bytes": 20971520,
+        "sha256": "1a3e05044e0f7caf86d0720ce25ad0746ef17d3e7c9fea8dcc1551b51c988d05"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.113",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.113",
+        "bytes": 20971520,
+        "sha256": "872559dad0ec34d1f5104b265582e538ffd7576a41a20320c4fedd9234974adc"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.114",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.114",
+        "bytes": 20971520,
+        "sha256": "c5764d8141292d23e7aecc8d4e0a6dea4bd719071210f03a12f4e1319e631819"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.115",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.115",
+        "bytes": 20971520,
+        "sha256": "df295c415898256e5c0146613be5a9780f976bc02fb6c665e48fc613091e0c8c"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.116",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.116",
+        "bytes": 20971520,
+        "sha256": "7bc687ab39473a190f33f1083221d8ea708bc467f2cd7301915b5c3d00801c77"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.117",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.117",
+        "bytes": 20971520,
+        "sha256": "4525d7487630868c314a61e6915371ac4f0f4814b1a3ebe0528fdb013046ac4c"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.118",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.118",
+        "bytes": 20971520,
+        "sha256": "8db8c5598d1695f616f20c40301688626dd10c80257485d22dc50778a6ca3f33"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.119",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.119",
+        "bytes": 20971520,
+        "sha256": "f71d40a60d3399e4afb0eb366b1db4e800066029c495fc2cf643896bb28e8c02"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.120",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.120",
+        "bytes": 20971520,
+        "sha256": "ba5976c73aaf2c1ebf057fa65641465133aa630f59e6d6035d4c66c4b9c16a0d"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.121",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.121",
+        "bytes": 20971520,
+        "sha256": "e60305c04577739be7ee42ee1c9eed4859ea2433c5f5bb5f33c6080ac44992dc"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.122",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.122",
+        "bytes": 20971520,
+        "sha256": "c07d8bc6075f465d944fbcee1a3175102241578aff7a02146325652c60d30e05"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.123",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.123",
+        "bytes": 20971520,
+        "sha256": "e5c891b8df8d534b195dd5481451e0644eb6d7c6b968ab59333d5f355ca36fc4"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.124",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.124",
+        "bytes": 20971520,
+        "sha256": "1d08f2296a75f7763ddf3876c327f83217476a8fe4db0ff5024552390f723c96"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.125",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.125",
+        "bytes": 20971520,
+        "sha256": "cc5d1436e89851e530a1234665f86c3de930ee3282f86d19f39feb3ca943e84d"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.126",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.126",
+        "bytes": 20971520,
+        "sha256": "fecae24ff94331292f3d0a908d063409973623a8ce4480bed7c81e4417ce7309"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.127",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.127",
+        "bytes": 20971520,
+        "sha256": "20a92c87d02f932d17e68c06b4468a10d89e5dd7c9f52d9e9386e27b380cd518"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.128",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.128",
+        "bytes": 20971520,
+        "sha256": "f58b4166eb62fbee3233c00b87b3b209c74ce9e2c5ad44aa0f5de91e399d8e4d"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.129",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.129",
+        "bytes": 20971520,
+        "sha256": "1c4a87eaac1330e48b19e1f67b89bfef256967e82dd0dc0d083e3bd68e58e479"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.130",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.130",
+        "bytes": 20971520,
+        "sha256": "b6ba5157560f4bc05bf1f69e017bbca47c8b4daed0b04640ce2811b8e1a4edc5"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.131",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.131",
+        "bytes": 20971520,
+        "sha256": "a4a2eac29ebf9e32cf47d855f1dafd85bc770e4423039dff1ab2e2ee1af80c4d"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.132",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.132",
+        "bytes": 20971520,
+        "sha256": "aa0ad4b1315b6282dc607d8f9ffa341ab444b965ea00808a921cb862bab38ce3"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.133",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.133",
+        "bytes": 20971520,
+        "sha256": "a4f97861bb690487f614f4e7526fcc8f4b09fc98848248360a3b04eb2db1f418"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.134",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.134",
+        "bytes": 20971520,
+        "sha256": "03f4222f1ff4e7f6041230b5fe877cb9f0a5234785ba4b8233281c01548f0d1c"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.135",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.135",
+        "bytes": 20971520,
+        "sha256": "f27d879487a003d5623af6eef860f7037f82f032ba2e4c01517a63886c8f624c"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.136",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.136",
+        "bytes": 20971520,
+        "sha256": "5de8ddec3556c4db9c7c5c457501ff004797c976afad834dfcfbd554e042f544"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.137",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.137",
+        "bytes": 20971520,
+        "sha256": "10552ca0a9309710fdb903de5edd564297a77c3e173d8dba51260e01e80404ad"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.138",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.138",
+        "bytes": 20971520,
+        "sha256": "792583d1643efb9b8f88fe9fb2f4df63f876c6f44ba4b2ba7efe7a148aab490d"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.139",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.139",
+        "bytes": 20971520,
+        "sha256": "86016b8bdc6130be9def805faf684f2d61e850ac1266bff69f3115b0e162f9b1"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.140",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.140",
+        "bytes": 20971520,
+        "sha256": "739ed766353ad0462c2e8a5685962c21f92b3a5e4e08ad3e9a63865a7491a85b"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.141",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.141",
+        "bytes": 20971520,
+        "sha256": "9b779d8d0ebfed5206f7a50bfc2a3213dc42bcfaba59716668292e7765e74766"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.142",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.142",
+        "bytes": 20971520,
+        "sha256": "0bcb7356755fc4a85b582f72f9acce534abfb2f342189f94c4346b924ddf04a2"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.143",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.143",
+        "bytes": 20971520,
+        "sha256": "16fc6c3c1fdd5f30ec454aaeba6a481545468c3c380ef9f651875597e8454dc7"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.144",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.144",
+        "bytes": 20971520,
+        "sha256": "5d5af71375481c888f8e2db9c3984de6543639f060d2f314597c4b0d6d007d08"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.145",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.145",
+        "bytes": 20971520,
+        "sha256": "854b42ee2960650716cdf577b7a2b2f4113d5b375ba42558eeb3e3315497dfdd"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.146",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.146",
+        "bytes": 20971520,
+        "sha256": "d54161023736f16cbc56a807b2ccc0f613779434aec9b478387e7b4f18d10765"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.147",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.147",
+        "bytes": 20971520,
+        "sha256": "1fb9e880dcbae33faf6b9311cd8c8cc3cc1092e99fa56b8faf4a4bb083f83cff"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.148",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.148",
+        "bytes": 20971520,
+        "sha256": "7d6af5d9b52c672008830b00fc05ecd4bb9709f23dad7142b7df54c6422eaa72"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.149",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.149",
+        "bytes": 20971520,
+        "sha256": "629b7bb85c279474cfc1d9ba2b412185a78c4205f6983297ca3da6f64042bcc1"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.150",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.150",
+        "bytes": 20971520,
+        "sha256": "dcf4eb464c2e3057139e3cd1b0ae8b3c581ce24ef301fa5b96d0e69a0ada8c9f"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.151",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.151",
+        "bytes": 20971520,
+        "sha256": "7cf844aadef204402681d7821feab43c4264e188d8f651fab5e2b3353049cb05"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.152",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.152",
+        "bytes": 20971520,
+        "sha256": "816a8d39f19445a211ee9ec06a256954637d9b235a60352876095b4f218ad92e"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.153",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.153",
+        "bytes": 20971520,
+        "sha256": "001db3db97bd76f88d8306d68f59df03b6ecdfde860db1ccfb0cd5ebfe694246"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.154",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.154",
+        "bytes": 20971520,
+        "sha256": "1a16c33b79237d3a96e4fa6229ee50a21cc32ba3eb572ce1ac124ca2efbd85a9"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.155",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.155",
+        "bytes": 20971520,
+        "sha256": "752dc8d6e54d8ee5bf46983ca67a98344d215d5a6bd7e953b603ce3f56f4a301"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.156",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.156",
+        "bytes": 20971520,
+        "sha256": "e73834f32bb8812daeb99ec7a5aa4660cdc537603423899512a0e95c686e3317"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.157",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.157",
+        "bytes": 20971520,
+        "sha256": "1c109efcfdc00e4c47caccb2ac918f8800060250e265a9557638b06ef4d43df8"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.158",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.158",
+        "bytes": 20971520,
+        "sha256": "28d0ce2b5e363c473428044c632a5bef354dd32ba5234b407df41d2e4af95586"
+      },
+      {
+        "name": "BoltAi-Gen1-v1.3-Q4_0.zip.159",
+        "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-v1.3-Q4_0.zip.159",
+        "bytes": 15057930,
+        "sha256": "4c4a3e21490e87416d3be7d3af1b5909375c6ccd440519fb958030bc5e725b9e"
       }
     ],
     "mmproj": {
-      "name": "BoltAi-Gen1-mmproj.gguf",
-      "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.gguf",
       "bytes": 986833664,
-      "sha256": "021059cce659fe7f9170d5599761d7bbaf644b798dab9503aca30dc43e6beb14"
+      "sha256": "021059cce659fe7f9170d5599761d7bbaf644b798dab9503aca30dc43e6beb14",
+      "zip_parts": [
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.000",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.000",
+          "bytes": 20971520,
+          "sha256": "482608fa2ff2d084bd93a2154ff843018e9654ab0ed4fba59e4e70fdee612b49"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.001",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.001",
+          "bytes": 20971520,
+          "sha256": "7d3bac6c7779f68f73cf1b7ed853a91f9260ebe3dfed72e1d41f8c3817a68461"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.002",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.002",
+          "bytes": 20971520,
+          "sha256": "85f92991e93d3884e262f3732dc96d1cc8d746279dd27c03ce4d3889d187aef5"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.003",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.003",
+          "bytes": 20971520,
+          "sha256": "fa5a41cb3b2ef94733f1f905ce76a2cc8f3ca4e1d11c564a70904fb3180952d1"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.004",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.004",
+          "bytes": 20971520,
+          "sha256": "95e5d11e857599a36f9f93e38e54ac8f49940ef0806b121eb1f2d5c14104e355"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.005",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.005",
+          "bytes": 20971520,
+          "sha256": "ddc35b212c2373527211f6a288a8ed2b6a98b1ac64ca47e84951d4cf2c2d5945"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.006",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.006",
+          "bytes": 20971520,
+          "sha256": "910f0fa9abaf0af0c29c70294c4db57c7ef0f60da5f8ed23853321885265e8ed"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.007",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.007",
+          "bytes": 20971520,
+          "sha256": "bd953ab165c53b69839f1f4906fc7a9c0910623e8355a9a1bf4f171f8a58703e"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.008",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.008",
+          "bytes": 20971520,
+          "sha256": "a2a48d150c5cf3e09badfe014efc96c0e11ab42068b95a820a885f2fb5526313"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.009",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.009",
+          "bytes": 20971520,
+          "sha256": "4e3ec17a4842987ed001b06c22df39c8453393b3904a6773137621ae55b79754"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.010",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.010",
+          "bytes": 20971520,
+          "sha256": "812d6348f154f076fa18a2bb30a89c3cb5d67bd1cd213d1e3000233cf0c7a013"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.011",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.011",
+          "bytes": 20971520,
+          "sha256": "7bdbe6e7dcaa688ba1566de9b22befb451b6eb2b852fc3d364a6781a9c7e2873"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.012",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.012",
+          "bytes": 20971520,
+          "sha256": "b3a098a6683e3f8927c9db9c548ea7b8f04d80889f94ef6ca6111a2414bf0a9d"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.013",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.013",
+          "bytes": 20971520,
+          "sha256": "318cd305117146b30853402b6a5c52bd284df2f1647e49224feac0f69b4c06a2"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.014",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.014",
+          "bytes": 20971520,
+          "sha256": "34593032161bd843e4586c592c09a5fff517d3b87995a160e13b6ed363465da9"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.015",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.015",
+          "bytes": 20971520,
+          "sha256": "a2e03e54bcdd0e182c6ebc6d2850102975460a5da2907097df9ed4f53f44c204"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.016",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.016",
+          "bytes": 20971520,
+          "sha256": "e44b0f4ac0972ba51a5d4a146dc0c2475062d5782ee79069d3bf19086294a695"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.017",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.017",
+          "bytes": 20971520,
+          "sha256": "148bc6d5f0491335b636cfa0fce7fdb06515502b7f00299dd7c48318a2c46cfb"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.018",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.018",
+          "bytes": 20971520,
+          "sha256": "af05da46b073ca94050b3a1c49857582983e67076da168e6c9ca16186e5d4b39"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.019",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.019",
+          "bytes": 20971520,
+          "sha256": "679bad726d71b744c1347a25678c65892d54daf4bcb92690eed246f83f76284b"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.020",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.020",
+          "bytes": 20971520,
+          "sha256": "3f0b02d35c3b465e4d01301ce3e52939b7f998979bec8a0912eaad7bc22ddc5e"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.021",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.021",
+          "bytes": 20971520,
+          "sha256": "e79685d6c3b4e24d01daf9c1ed97711eb754d431d125dae583e2382cf46a9bc6"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.022",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.022",
+          "bytes": 20971520,
+          "sha256": "2ccbc608888fa793f263b3c00d1f6d49cf7608aedc63f37371ab758912b3e9ba"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.023",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.023",
+          "bytes": 20971520,
+          "sha256": "d44a6291bc6b3de086a461503fb49b917ac2099d54c3fc492c06b64fa557a1ce"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.024",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.024",
+          "bytes": 20971520,
+          "sha256": "e208fcec74b8010cd2c6a872c2e807ab029a0e722cfa8af70293151a6ce536c6"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.025",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.025",
+          "bytes": 20971520,
+          "sha256": "c22595361f1a3fd6489d08a68758af21d9ec935d29072f4e452e031b8fcddd22"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.026",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.026",
+          "bytes": 20971520,
+          "sha256": "de801a77ebc98c67818a082c570d99c80c0281d789100e97f39826a5663402e7"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.027",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.027",
+          "bytes": 20971520,
+          "sha256": "526683bd7c2e24f242e4662c36283cf50d16a1a2a6a19035ecfc65334eae1f91"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.028",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.028",
+          "bytes": 20971520,
+          "sha256": "5408a932c8c3d49c646aaf02cef6d02634395c91c1968f85c69dc1d27c91165a"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.029",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.029",
+          "bytes": 20971520,
+          "sha256": "a4d256c73db0b15bb612d92081f56539ce94e3408211a0cc2e2737426bcb9135"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.030",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.030",
+          "bytes": 20971520,
+          "sha256": "1e8b63aacc1701c4a76fac383f076246f756a2c4731aa7d6206be7f7e33a1d43"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.031",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.031",
+          "bytes": 20971520,
+          "sha256": "1ccd8af388ca6f7426cf3cb8ce11585230e4871eb514d206201151138a043a22"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.032",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.032",
+          "bytes": 20971520,
+          "sha256": "7d5130da381b999c7d325939bc8539f4ee0dc712c5e9d831a56c9b4f5b8ee23e"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.033",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.033",
+          "bytes": 20971520,
+          "sha256": "09e2fd60141cbad6ac84ce7e98a577275910accf92706253ebb67d87f2b8a2a0"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.034",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.034",
+          "bytes": 20971520,
+          "sha256": "4a5a72583e83bce06aba9c0882f179090b6c8006ff4ab895461cb2e6d9f466c5"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.035",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.035",
+          "bytes": 20971520,
+          "sha256": "fa41e4cd470be5b0cb5bcdeafa3e164f87ca917fe2e6fc6025cde168d783196c"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.036",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.036",
+          "bytes": 20971520,
+          "sha256": "b2f9cdf33f5417d16faf4bbe4cc4ee1d7b83f71b5850504e0260e1dae1a5f533"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.037",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.037",
+          "bytes": 20971520,
+          "sha256": "cf8de2334be4b7586de403ba83ca0c471642051f9fe1973a064ffa4a261c90f5"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.038",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.038",
+          "bytes": 20971520,
+          "sha256": "de9a6952b3089c9de41631f3bea72c28e11ec3d246fcb00a35f92d9b3a12c524"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.039",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.039",
+          "bytes": 20971520,
+          "sha256": "4a2bb6b110b20d3a861f522a6995c927fd6a4160abbbfa69d5dd0e242444a122"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.040",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.040",
+          "bytes": 20971520,
+          "sha256": "9a96e06b3e65f6f9f805d5c726c5b2b4c2c711b4c002f7cae935f5b493d5724b"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.041",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.041",
+          "bytes": 20971520,
+          "sha256": "e774fbda88e86cca600568dc2d4fa2af696ce4351a7d19467dfc371062d89af5"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.042",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.042",
+          "bytes": 20971520,
+          "sha256": "319656b69c2f1f5d2422d1b1f78e3ae6e19e71285979c0e46a903ba9004176d0"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.043",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.043",
+          "bytes": 20971520,
+          "sha256": "7f8b0d1f36bef3de3416eb250e659d5bc90eb2e1864fd4c64fcf2e5fad0556a5"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.044",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.044",
+          "bytes": 20971520,
+          "sha256": "c1817b37c78ebb979c3a938bf0d634bae4902f4b756ce85a9ba45833b0dc4f2e"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.045",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.045",
+          "bytes": 20971520,
+          "sha256": "aa0fb171a5d8d3623a587b0f1e96d526f3486590105ccd301309a7d5828b3775"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.046",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.046",
+          "bytes": 20971520,
+          "sha256": "9b8c14d6d4d98dd30aaef361b82967b35e40b02892d458c415dcbbf841963432"
+        },
+        {
+          "name": "BoltAi-Gen1-mmproj.zip.047",
+          "url": "https://github.com/masterqc819/boltai-files/releases/download/gen1-v1.3/BoltAi-Gen1-mmproj.zip.047",
+          "bytes": 1172420,
+          "sha256": "e2687827635e1de418fbc79dc7c30ef049ad5e458852d43a95cbebf23eaf83f6"
+        }
+      ],
+      "file": "BoltAi-Gen1-mmproj.gguf"
     },
-    "join": "Download part00+part01 in order, concatenate, verify model_sha256. Bolt AI app parts-download support is the next app update; until then use scripts/join-gen1.*"
+    "join": "Download ALL parts in listed order. Model parts BoltAi-Gen1-v1.3-Q4_0.zip.000..159 concatenate byte-for-byte into BoltAi-Gen1-v1.3-Q4_0.zip, then unzip to get the .gguf. mmproj parts BoltAi-Gen1-mmproj.zip.000..047 concatenate into BoltAi-Gen1-mmproj.zip, then unzip. Each part is <=20 MiB (20971520 bytes) for browser upload. Verify per-part sha256 and extracted .gguf sha256 (model_sha256 / mmproj.sha256). Verified locally 2026-12-24: concatenated parts + unzip extracted hashes match originals.",
+    "part_bytes": 20971520
   },
   "pages": "https://masterqc819.github.io/boltai-files/",
   "worker": "https://long-hall-50c4.yannicklaflamme25.workers.dev"
