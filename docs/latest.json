@@ -7,7 +7,13 @@
     "sha256": "db46b650fadda8b548a79f6bef9817d601157c090d5150af576aadbe5438d042",
     "bytes": 33446308
   },
-  "windows": {     "version": "1.7.0",     "parts_base": "https://github.com/masterqc819/boltai-files/releases/download/boltai-windows-v1.7.0/",     "parts": ["BoltAI-Windows-v1.7.0.zip.part00", "BoltAI-Windows-v1.7.0.zip.part01", "BoltAI-Windows-v1.7.0.zip.part02", "BoltAI-Windows-v1.7.0.zip.part03", "BoltAI-Windows-v1.7.0.zip.part04", "BoltAI-Windows-v1.7.0.zip.part05"],     "sha256": "5d533e201208fd3eaa8f4834a9ab41c88a212d52141d70e51d690a83f17bba41",     "bytes": 123048519   },   "gen1": {
+  "windows": {
+      "version": "1.7.0",
+      "zip_url": "https://github.com/masterqc819/boltai-files/releases/download/boltai-windows-v1.7.0/BoltAI-Windows-v1.7.0.zip",
+      "sha256": "5d533e201208fd3eaa8f4834a9ab41c88a212d52141d70e51d690a83f17bba41",
+      "bytes": 123048519
+  },
+  "gen1": {
     "version": "1.3.0",
     "format": "split-zip-20mb",
     "model_file": "BoltAi-Gen1-v1.3-Q4_0.gguf",
