@@ -4,8 +4,8 @@
     "version": "1.28.0",
     "versionCode": 41,
     "apk_url": "https://github.com/masterqc819/boltai-files/releases/download/boltai-v1.28.0/BoltAI-v1.28.0.apk",
-    "sha256": "7b34353db108245aa660e9dfda2d3f6bae4e1c3bd27a1f7b1dff37bbbbd1992c",
-    "bytes": 33495460
+    "sha256": "b94b8aaba213d01748d30a934276b764ef6bee2f7aba398b48fae1263686d07e",
+    "bytes": 33528284
   },
   "windows": {
       "version": "1.7.0",
