@@ -1,0 +1,30 @@
+name: Publish Windows v1.8.0 single zip
+on:
+  push:
+    paths:
+      - 'win180.part.04'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join parts and verify
+        run: |
+          cat win180.part.00 win180.part.01 win180.part.02 win180.part.03 win180.part.04 > BoltAI-Windows-v1.8.0.zip
+          echo "ba7903da3fe8c91b3ed17dfc324ab0dbc2977666511a4aa077405ae029798774  BoltAI-Windows-v1.8.0.zip" | sha256sum -c -
+          test "$(stat -c%s BoltAI-Windows-v1.8.0.zip)" = "123062074"
+      - name: Upload single asset and publish draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload boltai-windows-v1.8.0 BoltAI-Windows-v1.8.0.zip --clobber
+          gh release edit boltai-windows-v1.8.0 --draft=false --latest=false
+      - name: Clean up transport parts and workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git rm -q win180.part.00 win180.part.01 win180.part.02 win180.part.03 win180.part.04 .github/workflows/publish-windows-v180.yml
+          git commit -m "Clean up Windows v1.8.0 transport parts"
+          git push
