@@ -8,10 +8,10 @@
     "bytes": 33610204
   },
   "windows": {
-      "version": "1.8.0",
-      "zip_url": "https://github.com/masterqc819/boltai-files/releases/download/boltai-windows-v1.8.0/BoltAI-Windows-v1.8.0.zip",
-      "sha256": "ba7903da3fe8c91b3ed17dfc324ab0dbc2977666511a4aa077405ae029798774",
-      "bytes": 123062074
+      "version": "1.9.0",
+      "zip_url": "https://github.com/masterqc819/boltai-files/releases/download/boltai-windows-v1.9.0/BoltAI-Windows-v1.9.0.zip",
+      "sha256": "46eb331ad6161d536890f81d1ec046d2bd776b26ab6b93f17f9affffd1fbfe72",
+      "bytes": 123064101
   },
   "gen1": {
     "version": "1.3.0",
