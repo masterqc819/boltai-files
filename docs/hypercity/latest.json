@@ -1,0 +1,8 @@
+{
+  "version": "1.3.0",
+  "channel": "stable",
+  "zip_url": "https://github.com/masterqc819/boltai-files/releases/download/hypercity-launcher-v1.3.0/HyperCity-Launcher-v1.3.0.zip",
+  "sha256": "f599a41fc5f5f9bd6ac70a19a60342e7ca38a4cecfd1202a2ae3b4dd7d1146e8",
+  "bytes": 121672007,
+  "notes": "HyperCity Launcher v1.3.0 \u2014 everything in one place.\n\u2022 Rooms browser: all 16 public rooms with theme, size and live server online counts, search + filters, play straight into a room.\n\u2022 Games hub (dice duel, quiz, casino, arcade), Quests & Events, badges, friends, Creator tools (create room, floorplan, wired).\n\u2022 Real server data everywhere: balances, marketplace listings, inventory, protocol + capabilities, ping graph. Protocol-v2 features light up automatically when the server advertises them.\n\u2022 Update changelog + download progress, SHA-256 verified 1-click update, optional UI sounds, reduced-motion respect, smaller-window layout, full keyboard focus."
+}
