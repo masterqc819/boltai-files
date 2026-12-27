@@ -1,1 +1,11 @@
-{"bytes":124450844,"channel":"stable","notes":"HyperCity Launcher v1.7.1 — login fix.\n• Fixed \"WebSocket is not defined\" on Windows: register, login and session resume reach the HyperCity server again.\n• Mobile launcher + Jobs pack, bundled game v15: horizontal in-game launcher, auto-update, strict-contract Jobs, hi-res characters, Neon Pulse, My Looks/likes sync, locker Secret HQ.\n• 1-click update is SHA-256 verified with backup + automatic rollback.","sha256":"9001195190f9a1a392d1631fb84c664753abd1cb634a07667ac141763c1ceae8","version":"1.7.1","zip_url":"https://github.com/masterqc819/boltai-files/releases/download/hypercity-launcher-v1.7.1/HyperCity-Launcher-v1.7.1.zip"}
+{
+  "version": "1.8.0",
+  "channel": "stable",
+  "zip_url": "https://github.com/masterqc819/boltai-files/releases/download/hypercity-launcher-v1.8.0/HyperCity-Launcher-v1.8.0.zip",
+  "sha256": "b86ede786926829ada86b941fa0784fa2e1f0087f764ac05a0fa948a5e0d8811",
+  "bytes": 118357762,
+  "installer_url": "https://github.com/masterqc819/boltai-files/releases/download/hypercity-launcher-v1.8.0/HyperCity-Launcher-v1.8.0-Setup.exe",
+  "installer_sha256": "5181b1a4de4f31c77c7678db1211b764f4d673306f62bd4c3dfcc1c96d52dfc2",
+  "installer_bytes": 91531348,
+  "notes": "HyperCity Launcher v1.8.0 \u2014 Windows installer + bundled game v17 Living City.\n\u2022 Proper per-user installer with shortcuts + uninstaller, portable zip kept.\n\u2022 Bundled v17: pets/effects sync, homes gallery, parties/events/notifications, taller rooms with weather, quality modes.\n\u2022 Remembered login (DPAPI), fullscreen/borderless/F11, one-click SHA-256 verified update with backup + rollback."
+}
