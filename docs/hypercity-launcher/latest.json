@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "channel": "stable",
-  "zip_url": "https://github.com/masterqc819/boltai-files/releases/download/hypercity-launcher-v1.6.0/HyperCity-Launcher-v1.6.0.zip",
-  "sha256": "a277bc0b987065d2204a1a439dec6de8d774331630b8f690eb4eb6d7edd7d2be",
-  "bytes": 113471652,
-  "notes": "HyperCity Launcher v1.6.0 \u2014 security + offline session fix, bundled game v13.\n\u2022 Session token encrypted at rest (Windows DPAPI) and handed only to the official game page \u2014 never to any other site.\n\u2022 Offline launch no longer logs you out: saved session + bundled copy plays offline, re-syncs when the server is back.\n\u2022 1-click update backs up your current install first and rolls back automatically if anything fails; download is size-checked and SHA-256 verified.\n\u2022 Bundled game v13: hi-res 2x characters, guided onboarding, room jobs, My Looks/likes sync, locker Secret HQ. News leads with v13."
+  "zip_url": "https://github.com/masterqc819/boltai-files/releases/download/hypercity-launcher-v1.7.0/HyperCity-Launcher-v1.7.0.zip",
+  "sha256": "22cbcda8cae24841b26712484184c182420a3de155997d502b7504244df13b13",
+  "bytes": 113473000,
+  "notes": "HyperCity Launcher v1.7.0 \u2014 Jobs pack, bundled game v14.\n\u2022 Jobs is the first system pack under a strict contract: declared capped sparks/credits creation, no spending, no items to orphan.\n\u2022 Clean disable: active shifts cancel with no pay and no penalty; earned currency, badges and progress are kept and resume on re-enable.\n\u2022 Bundled game v14 with hi-res characters, room jobs contract card, Neon Pulse, My Looks/likes sync, locker Secret HQ.\n\u2022 1-click update is SHA-256 verified with backup + automatic rollback."
 }
