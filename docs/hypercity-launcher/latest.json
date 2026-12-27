@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "channel": "stable",
-  "zip_url": "https://github.com/masterqc819/boltai-files/releases/download/hypercity-launcher-v1.5.0/HyperCity-Launcher-v1.5.0.zip",
-  "sha256": "10041120250d9d4e29691449759f7ab40bbca0a6fa46eda29d2bce5adb50b25d",
-  "bytes": 121689932,
-  "notes": "HyperCity Launcher v1.5.0 \u2014 Today in HyperCity.\n\u2022 Fun home cards from real server data only: daily reward/streak, live events, nearest quest, busiest room, your rarest badge, market listings, plus a date-picked room spotlight. Nothing faked when the server is quiet.\n\u2022 News leads with v11 badge rarity, greeting by name, home room preview follows the busiest reported room, rooms sort busiest-first.\n\u2022 Bundled game v12 Neon Pulse. Server account, rooms, games, marketplace, friends, creator tools and SHA-256 verified 1-click update unchanged."
+  "zip_url": "https://github.com/masterqc819/boltai-files/releases/download/hypercity-launcher-v1.6.0/HyperCity-Launcher-v1.6.0.zip",
+  "sha256": "a277bc0b987065d2204a1a439dec6de8d774331630b8f690eb4eb6d7edd7d2be",
+  "bytes": 113471652,
+  "notes": "HyperCity Launcher v1.6.0 \u2014 security + offline session fix, bundled game v13.\n\u2022 Session token encrypted at rest (Windows DPAPI) and handed only to the official game page \u2014 never to any other site.\n\u2022 Offline launch no longer logs you out: saved session + bundled copy plays offline, re-syncs when the server is back.\n\u2022 1-click update backs up your current install first and rolls back automatically if anything fails; download is size-checked and SHA-256 verified.\n\u2022 Bundled game v13: hi-res 2x characters, guided onboarding, room jobs, My Looks/likes sync, locker Secret HQ. News leads with v13."
 }
