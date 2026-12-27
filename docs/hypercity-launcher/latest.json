@@ -1,8 +1,1 @@
-{
-  "version": "1.7.0",
-  "channel": "stable",
-  "zip_url": "https://github.com/masterqc819/boltai-files/releases/download/hypercity-launcher-v1.7.0/HyperCity-Launcher-v1.7.0.zip",
-  "sha256": "22cbcda8cae24841b26712484184c182420a3de155997d502b7504244df13b13",
-  "bytes": 113473000,
-  "notes": "HyperCity Launcher v1.7.0 \u2014 Jobs pack, bundled game v14.\n\u2022 Jobs is the first system pack under a strict contract: declared capped sparks/credits creation, no spending, no items to orphan.\n\u2022 Clean disable: active shifts cancel with no pay and no penalty; earned currency, badges and progress are kept and resume on re-enable.\n\u2022 Bundled game v14 with hi-res characters, room jobs contract card, Neon Pulse, My Looks/likes sync, locker Secret HQ.\n\u2022 1-click update is SHA-256 verified with backup + automatic rollback."
-}
+{"bytes":124450844,"channel":"stable","notes":"HyperCity Launcher v1.7.1 — login fix.\n• Fixed \"WebSocket is not defined\" on Windows: register, login and session resume reach the HyperCity server again.\n• Mobile launcher + Jobs pack, bundled game v15: horizontal in-game launcher, auto-update, strict-contract Jobs, hi-res characters, Neon Pulse, My Looks/likes sync, locker Secret HQ.\n• 1-click update is SHA-256 verified with backup + automatic rollback.","sha256":"9001195190f9a1a392d1631fb84c664753abd1cb634a07667ac141763c1ceae8","version":"1.7.1","zip_url":"https://github.com/masterqc819/boltai-files/releases/download/hypercity-launcher-v1.7.1/HyperCity-Launcher-v1.7.1.zip"}
