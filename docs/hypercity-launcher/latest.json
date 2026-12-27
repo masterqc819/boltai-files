@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "channel": "stable",
-  "zip_url": "https://github.com/masterqc819/boltai-files/releases/download/hypercity-launcher-v1.4.0/HyperCity-Launcher-v1.4.0.zip",
-  "sha256": "a9bc37f4eb342877d7d32f2ee456fca8b3b1f8d6a613c2b3d2491e9f3e0d2d84",
-  "bytes": 121673330,
-  "notes": "HyperCity Launcher v1.4.0 \u2014 badge rarity wall.\n\u2022 Your badges show live rarity (Common to Unique) and the real server owner count, rarest first, on your profile and in Quests & Events.\n\u2022 Bundled game updated to HyperCity v11 (badge wall in Quests, rarity chips on profiles).\n\u2022 Server account, rooms browser, games, marketplace, friends, creator tools and SHA-256 verified 1-click update unchanged."
+  "zip_url": "https://github.com/masterqc819/boltai-files/releases/download/hypercity-launcher-v1.5.0/HyperCity-Launcher-v1.5.0.zip",
+  "sha256": "10041120250d9d4e29691449759f7ab40bbca0a6fa46eda29d2bce5adb50b25d",
+  "bytes": 121689932,
+  "notes": "HyperCity Launcher v1.5.0 \u2014 Today in HyperCity.\n\u2022 Fun home cards from real server data only: daily reward/streak, live events, nearest quest, busiest room, your rarest badge, market listings, plus a date-picked room spotlight. Nothing faked when the server is quiet.\n\u2022 News leads with v11 badge rarity, greeting by name, home room preview follows the busiest reported room, rooms sort busiest-first.\n\u2022 Bundled game v12 Neon Pulse. Server account, rooms, games, marketplace, friends, creator tools and SHA-256 verified 1-click update unchanged."
 }
