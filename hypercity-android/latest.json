@@ -1,8 +1,1 @@
-{
-  "version": "1.0.1",
-  "versionCode": 2,
-  "apk_url": "https://masterqc819.github.io/boltai-files/hypercity-android/HyperCity-Launcher-Android-v1.0.1.apk",
-  "sha256": "50582f5ba607e288d0df09fc9424f8525830cd05368fd45b458877375c76add0",
-  "bytes": 680123,
-  "notes": "Login screen fix: real Neon Lobby hero, clean bundled font, buttons fit landscape. Real HyperCity login, PLAY with no second login, rooms/friends/shop, SHA-verified auto-update."
-}
+{"version":"1.1.0","versionCode":3,"apk_url":"https://masterqc819.github.io/boltai-files/hypercity-android/HyperCity-Launcher-Android-v1.1.0.apk","sha256":"eeb687417be6488911371571bbf49cc9a61670db42c09f40cdd60b55c2329e1f","bytes":907371,"notes":"Real HyperCity is the hotel: PLAY opens the live hotel, no account or login gate, local session. Old hotel tabs removed."}
